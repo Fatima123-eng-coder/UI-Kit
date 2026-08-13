@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UI Kit Demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Reusable UI Kit</p>
+          <h1>Vanilla JS component demo</h1>
+        </div>
+      </header>
+
+      <main class="demo-layout">
+        <section class="demo-section">
+          <div class="section-heading">
+            <h2>Buttons</h2>
+            <span>Variants</span>
+          </div>
+          <div id="button-demo" class="button-row"></div>
+        </section>
+
+        <section class="demo-section">
+          <div class="section-heading">
+            <h2>Cards</h2>
+            <span>Content blocks</span>
+          </div>
+          <div id="card-demo" class="card-grid"></div>
+        </section>
+
+        <section class="demo-section split-section">
+          <div class="panel-block">
+            <div class="section-heading">
+              <h2>Modal</h2>
+              <span>Dialog window</span>
+            </div>
+            <div id="modal-demo" class="stacked-actions"></div>
+          </div>
+
+          <div class="panel-block">
+            <div class="section-heading">
+              <h2>Toast</h2>
+              <span>Notification stack</span>
+            </div>
+            <div id="toast-demo" class="stacked-actions"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
